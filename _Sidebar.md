@@ -6,4 +6,4 @@
 
 [Use Case](/KhaledSakr/pdf_viewer/use-case)
 
-[Class Diagram](/KhaledSakr/pdf_viewer/class-diagram)
+[Class Diagram](KhaledSakr/pdf_viewer/wiki/Class-Diagram)
